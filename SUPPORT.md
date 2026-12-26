@@ -1,20 +1,22 @@
-# Take A Note — Support
+# Take A Note: Support
 
-Need help with Take A Note? Email **salarumer02@gmail.com** and include the iPhone model and what happened. A reply usually comes within two days.
+Need help? Email **salarumer02@gmail.com** and include your iPhone model and what happened. A reply usually comes within two days.
 
 ## Common questions
 
-**How do I cancel my subscription?** On your iPhone open Settings → your name → Subscriptions → Take A Note → Cancel. Deleting the app or your account does not cancel it.
+**Will my notes come back on a new phone?** Yes. Sign in with the same Apple or Google account.
 
-**I paid but the plan didn't switch on.** Open the plans screen and tap **Restore purchases**. It can take a minute. If it still doesn't work, email me the email on your Apple or Google sign-in.
+**How do I delete a note?** Press and hold it on the home screen, or open it and tap the bin.
 
-**How do I get my notes out of the app?** On the home screen tap **Export all notes** (shown while your online copies are about to be removed), or open a note and use Share for text, PDF or Word.
+**How do reminders work?** Write a time in a note, such as "call mum tomorrow at 6pm", and the app asks if you want a reminder. Times are understood in English. Allow notifications for Take A Note in your iPhone's Settings.
 
-**How long are my recordings kept online?** With a subscription, until you delete them. Recordings made on the free trial are removed from online storage after 30 days; your notes stay on your phone. If a subscription ends, online copies are removed after 30 days.
+**How do I use Siri?** Say "Hey Siri, new note in Take A Note".
 
-**How do I delete my data?** Settings → Account and plan → Delete account. This removes your sign-in and everything stored online. You can also email the address above.
+**How do I get a note out of the app?** Open it and tap the share button.
 
-**Which languages work?** More than 70.
+**How do I delete my data?** Settings, Account, Delete account. This removes your account and all your notes. You can also email the address above.
+
+**I had a subscription.** The app no longer sells one. To stop being charged, open your iPhone's Settings, tap your name, then Subscriptions, and cancel Take A Note. Deleting the app or your account does not cancel it.
 
 ## Links
 

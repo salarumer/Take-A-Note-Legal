@@ -1,6 +1,6 @@
 # Take A Note
 
-Record a lecture, a meeting or a conversation and get a transcript with the speakers told apart, clear notes, and answers to your questions. Made by Salar Muhammad Umer.
+Write short notes and find them again: type them or tell Siri, get reminded, and ask questions about what you wrote. Made by Salar Muhammad Umer.
 
 - [Privacy policy](privacy-policy.md)
 - [Support](SUPPORT.md)
